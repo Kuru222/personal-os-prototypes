@@ -1,0 +1,21 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+requests==2.32.3
+python-dotenv==1.0.1
+
+# Noise suppression
+noisereduce==3.0.2
+
+# Speaker diarization
+pyannote.audio==3.3.2
+# pyannote.audio 3.3.2 breaks with newer releases of these packages
+torch==2.5.1
+torchaudio==2.5.1
+numpy<2
+huggingface_hub<1.0
+
+# Speech to text (multilingual)
+faster-whisper==1.0.3
+
+# Audio handling
+soundfile==0.12.1

@@ -1,0 +1,13 @@
+.env
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Call recordings and extracted data are private
+audio/*
+!audio/.gitkeep
+*.wav
+*.mp3
+*.m4a
+*.db

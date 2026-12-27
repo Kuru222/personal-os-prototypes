@@ -1,0 +1,20 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+
+# Android
+.gradle/
+.idea/
+build/
+local.properties
+*.apk
+*.jks
+*.keystore
+
+# Recordings and extracted data are private
+*.wav
+*.mp3
+*.m4a
+*.db
